@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="Content Harness — agent content and phone automation">
+</p>
+
 # Content Harness MCP 🔌
 
 Give any MCP agent read access to [contentharness.dev](https://contentharness.dev) — a knowledge base on building a "content harness" with Claude, AI video and automation. Agents can **search** the guides and pull any one back **in full as markdown**.
