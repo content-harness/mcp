@@ -1,0 +1,15 @@
+{
+  "name": "content-harness-mcp",
+  "version": "1.0.0",
+  "description": "Read-only MCP server for contentharness.dev: search guides on AI video and Claude workflows, and fetch any guide as markdown.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "content-harness-mcp": "index.mjs" },
+  "files": ["index.mjs", "server.json", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node index.mjs", "test": "node --test" },
+  "homepage": "https://contentharness.dev/mcp",
+  "repository": { "type": "git", "url": "git+https://github.com/content-harness/mcp.git" },
+  "bugs": { "url": "https://github.com/content-harness/mcp/issues" },
+  "keywords": ["mcp", "model-context-protocol", "contentharness", "ai-video", "content-automation", "claude"]
+}

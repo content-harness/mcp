@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.content-harness/mcp",
+  "title": "Content Harness",
+  "description": "Search contentharness.dev guides on AI video and Claude workflows; fetch any guide as markdown.",
+  "repository": {
+    "url": "https://github.com/content-harness/mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://contentharness.dev",
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "content-harness-mcp",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://contentharness.dev/api/mcp"
+    }
+  ]
+}
